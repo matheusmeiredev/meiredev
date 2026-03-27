@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+
+    <title>Meireles</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <meta charset="utf-8"> <!-- Comando que permite o browser entender corretamente os textos -->
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Comando que permite dimensionar a tela de maneira automática -->
+    <link rel="stylesheet" href="style.css"> <!-- Comando que permite acessar o arquivo CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"> <!-- Biblioteca -->
+
+</head>
+
+<body>
+
+    <header>
+
+    <div class="header-conteudo">
+    <div class="titulo">
+    <img src="img/logo.png" alt="logo do site">
+    </div>
+
+    <div class="lema">
+    <label>
+    <p>"Transformando ideias em software"</p>
+    </label>
+    </div>
+
+    </div>
+
+    </header>
+
+    <section>
+
+    <!-- BOTÃO -->
+    <button class="menu-btn" onclick="toggleMenu()">
+    <span class="menu-icon">☰</span>
+    <span class="menu-text">Menu</span>
+    </button>
+
+    <!-- Menu -->
+    <nav id='menu'>
+
+    <a href="index.html"><span class="fas fa-home"></span> Início</a><br>
+    <a href="novidades.html"><span class="fas fa-bell"></span> Novidades</a><br>
+    <a href="sobre.html"><span class="fas fa-user"></span> Sobre</a><br>
+    <a href="servicos.html"><span class="fas fa-briefcase"></span> Portfólio</a><br>
+    <a href="contato.html"><span class="fas fa-envelope"></span> Contatos</a>
+
+    </nav>
+
+    <article class="portfolio">
+
+        <h2>Meus Projetos</h2>
+
+  <div class="carousel">
+    <button class="btn prev">&#10094;</button>
+
+    <div class="carousel-track">
+    
+    <div class="card">
+    <a href="https://www.ibm.com/br-pt" target="_blank">
+    <img src="img/projeto1.jpg" alt="Projeto 1">
+    </a>
+    <h3>https://www.ibm.com/br-pt</h3>
+    </div>
+
+    <div class="card">
+    <a href="https://www.movida.com.br/" target="_blank">
+    <img src="img/projeto2.jpg" alt="Projeto 2">
+    </a>
+    <h3>www.movida.com.br</h3>
+    </div>
+
+    <div class="card">
+    <img src="img/projeto3.jpg" alt="Projeto 3">
+    </a>
+    <h3>Html, CSS e JavaScript</h3>
+    </div>
+
+    </div>
+
+    <button class="btn next">&#10095;</button>
+  </div>
+    
+    </article>
+    
+    </section>
+
+    <footer>
+
+    <div class="footer-conteudo">
+
+    <div class="copyright">
+    <label>
+    © 2026 Meiredev Dev Full Stack Jr | Todos os direitos reservados.
+    </label>
+    </div>
+    
+    <div class="footer-contato">
+    <div class="social-icons">
+    <label>
+    <a href="https://www.instagram.com/meireles_mth?igsh=MTE0Y2JqZWVkamM0Nw%3D%3D" target="_blank"><span class="fab fa-instagram"></span></a>
+    <a href="https://web.facebook.com/MTHMatheusMeirelesMTH" target="_blank"><span class="fab fa-facebook"></span></a>
+    <a href="https://www.linkedin.com/in/matheus-dos-santos-meireles-6721a4149/" target="_blank"><span class="fab fa-linkedin"></span></a>
+    <a href="https://wa.me/qr/MUJB7HL6VXDGH1" target="_blank"><span class="fab fa-whatsapp"></span></a>
+    </label></div>
+
+    <div>
+    <label>
+    <p>Email: 3sgtmeireles@gmail.com</p>
+    Tel (21) 97917-7780 
+    </label></div>
+    </div>
+
+    </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
