@@ -14,24 +14,31 @@
 }
 
 .header-conteudo {
-    width: 80%;
+    display: block;
+    width: 85%;
     margin: 0 auto;
 
-    justify-content: left;
     align-items: center;
-    gap: 100px;
 
-    display: flex;
+    padding: 5px 10px;
 }
+
+    .minha-foto{
+    text-align: center;
+    }
 
     .titulo h1,.titulo h4 {
     margin: 0;
     padding: 0;
 }
 
+    .lema{
+    text-align: center;
+    }
+
 .minha-foto img {
-    width: 220px;   /* tamanho da imagem */
-    height: 220px;   /* mantém proporção */
+    width: 200px;   /* tamanho da imagem */
+    height: 200px;   /* mantém proporção */
     object-fit: cover;  /* evita deformar */
     border-radius: 50%; /* transforma em círculo */
 }
@@ -116,6 +123,19 @@ article {
     justify-content: center; /* espaçamento horizontal */
     gap: 5px; /* espaçamento entre balões */
     padding: 5px;
+    flex-direction: row;
+}
+
+@media (max-width: 768px) {
+    .baloes-container{
+    flex-direction: column;
+    align-items: center;
+    }
+    .footer-conteudo{
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    }
 }
 
 .balao {
@@ -136,24 +156,27 @@ article {
 }
     
     section {
-    width: 80%;
-     margin: 0 auto;
+    width: 85%;
+    margin: 0 auto;
 }
 
 /* Rodapé da página */
 footer {
     background-color: #070a365e;
-    height: 80px;
     color: white;
+    font-size: 12px;
 }
 
 .footer-conteudo {
     display: flex;
-    justify-content: center;
+    width: 85%;
+    margin: 0 auto;
+
+    justify-content: space-between;
     align-items: center;
-    font-size: 12px;
-    gap: 200px;
-    padding: 5px 0px;
+
+    padding: 5px 10px;
+    flex-wrap: wrap;
 }
 
 .footer-conteudo a {
@@ -211,7 +234,7 @@ footer {
     margin-top: 10px;
 }
 
-    .btn {
+.btn {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
@@ -225,36 +248,35 @@ footer {
     pointer-events: all;
 }
 
-    .prev { left: 10px; }
-    .next { right: 10px; }
+.prev { left: 10px; }
+.next { right: 10px; }
 
     /*Página de desconto*/
-    .novidades {
-    padding: 60px 20px;
+.novidades {
     background: #070708;
     color: #fff;
 }
 
-    .novidades .container {
+.novidades .container {
     max-width: 900px;
     margin: auto;
 }
 
-    .novidades h1 {
+.novidades h1 {
     text-align: center;
     margin-bottom: 30px;
 }
 
-    .novidades h2 {
+.novidades h2 {
     margin-top: 25px;
 }
 
-    .novidades ul {
+.novidades ul {
     margin-top: 10px;
 }
 
     /*Página de CONTATO*/
-    .btn-contato {
+.btn-contato {
     display: inline-block;
     margin-top: 20px;
     padding: 12px 20px;
@@ -266,18 +288,17 @@ footer {
     transition: 0.3s;
 }
 
-    .btn-contato:hover {
+.btn-contato:hover {
     background: #16a34a;
 }
 
-    .contato {
-    padding: 20px 300px;
+.contato {
     background: #070708;
     color: white;
-    text-align: center;   
+    text-align: left;   
 }
 
-    .btn-email {
+.btn-email {
     display: inline-block;
     margin-top: 20px;
     padding: 14px 22px;
@@ -289,7 +310,7 @@ footer {
     transition: 0.3s;
 }
 
-    .btn-email:hover {
+.btn-email:hover {
     background: #2563eb;
 }
 
